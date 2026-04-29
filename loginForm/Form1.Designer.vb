@@ -70,13 +70,15 @@ Partial Class Form1
         ' 
         ' btnLogin
         ' 
+        btnLogin.BackColor = SystemColors.ButtonHighlight
         btnLogin.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnLogin.ForeColor = SystemColors.ControlText
         btnLogin.Location = New Point(232, 364)
         btnLogin.Name = "btnLogin"
         btnLogin.Size = New Size(140, 60)
         btnLogin.TabIndex = 4
         btnLogin.Text = "Login"
-        btnLogin.UseVisualStyleBackColor = True
+        btnLogin.UseVisualStyleBackColor = False
         ' 
         ' PictureBox1
         ' 
@@ -93,7 +95,7 @@ Partial Class Form1
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = SystemColors.ButtonFace
-        ClientSize = New Size(582, 697)
+        ClientSize = New Size(631, 697)
         Controls.Add(PictureBox1)
         Controls.Add(btnLogin)
         Controls.Add(txtPassword)
