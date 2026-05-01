@@ -9,8 +9,8 @@
     End Sub
     Private Async Sub btnLogin_Click(sender As Object, e As EventArgs) Handles btnLogin.Click
 
-        Dim admin As String = "Admin"
-        Dim passwordAdmin As String = "Admin123"
+        Dim admin As String = "admin"
+        Dim passwordAdmin As String = "admin123"
 
         If txtUsername.Text = admin And txtPassword.Text = passwordAdmin Then
             MessageBox.Show("Login Successfully", "Success",
